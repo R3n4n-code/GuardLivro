@@ -1,0 +1,16 @@
+:root {
+  --cor-primaria: #250902;
+  --cor-segundaria: #800e13;
+  --cor-terciaria: #460512;
+  --cor-transicao: #ad2831;
+  --branco: #ffffff;
+}
+
+
+
+body {
+  background-color: var(--cor-primaria);
+  margin: 0;
+  padding: 0;
+  font-family: Inter, Plus Jakarta Sans, sans-serif;
+}

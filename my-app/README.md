@@ -3,7 +3,7 @@
 O **GuardLivro** é uma aplicação moderna para gerenciamento e avaliação de livros. Este projeto foi desenvolvido focado em boas práticas de engenharia de software,para se tornar uma aplicação robusta, totalmente tipada, integrada a um banco de dados real na nuvem e coberta por testes automatizados.
 
 ## 🚀 Link do Projeto no Ar
-👉 [Acesse a aplicação na Vercel aqui](guard-livro.vercel.app)
+👉 [Acesse a aplicação na Vercel aqui](https://guard-livro.vercel.app/)
 
 ---
 
